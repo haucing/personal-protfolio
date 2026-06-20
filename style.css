@@ -1,0 +1,362 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: white;
+ }
+ /* common */
+ .container{
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    scroll-behavior: smooth; 
+    
+ }
+ .container:not(#header .container){
+   padding: 10px;
+ }
+
+ .box-shadow{
+   box-shadow: 3px 3px 8px #484240;
+ }
+ .section-title{
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+   }
+   .aboutme, .myskill, 
+   .myworks, .contactme, .footer{
+      margin-top: 50px;
+   }
+ /* end common */
+   .main-container{
+    background-color: #3B2F2F;
+    padding-top:50px;
+ }
+
+  
+ .header .container{
+    
+    border: 5px solid gray;
+    align-items: center;
+    border-radius:10px ;
+    background-color: #4E342E;
+   
+ }
+ .header .container .content{
+    flex-basis: 60%;
+    text-align: center;
+    line-height: 25px;
+    color: white;
+ }
+
+ .header .container .content h4{
+    letter-spacing:5px;
+ } 
+
+ .header .container .content h4, 
+ .header .container .content h1,
+ .header .container .content p{
+    margin-bottom: 20px;
+ }
+
+ .header .container .image-div{
+    flex-basis:40% ;
+ }
+
+ .header .container .image-div img{
+    width: 100%;
+ }
+
+ 
+ .social-icons a{
+    color: white;
+    margin-right: 15px;
+    font-size: 20px;
+ }
+
+.social-icons .fa-youtube{
+    color: red;
+
+}
+.social-icons .fa-instagram {
+    color:rgb(120, 48, 60) ;
+}
+
+.social-icons .fa-facebook {
+    color:rgb(0,0,220) ;
+}
+
+/* About Me */
+
+/* .aboutme{
+    margin-top:50px ;
+} */
+
+.aboutme .container{
+    align-items: center;
+     
+}
+
+
+.aboutme .container div{
+    /* border: 3px solid gray; */
+    flex-basis: 50%;
+}
+
+.aboutme .container .image-div img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: auto;
+    display: block;
+    object-fit: cover;
+    
+}
+
+.aboutme .content h2{
+     line-height:40px ;
+}
+
+ /* My Skill */
+
+ .myskill .container{
+    align-items: center;
+ }
+
+ .myskill .container > div{
+    /* border:3px solid gray ; */
+    flex-basis: 50%;
+     
+ }
+.myskill .content .title-2,
+.myskill .content .title-3{
+    margin-top:30px ;
+}
+
+ 
+.myskill .content ul{
+    list-style-type: none;
+}
+
+.myskill .content ul li{
+    display: inline-block;
+    background-color:rgba(116, 108, 108, 0.7);
+    border-radius: 3px;
+}
+
+ 
+
+
+ .myskill .image-div img{
+    width: 250px;
+    margin: auto;
+    display: block;
+    border-radius:5px ;
+    object-fit: cover;
+ }
+
+ /* My Work */
+ /* .myworks{
+    margin-top:50px ;
+ } */
+ 
+ .myworks .container{
+    justify-content:space-between;
+ }
+
+ .myworks .container .card{
+    background-color:#4E342E ;
+    flex-basis:30% ;
+    padding:20px 10px;
+    border-radius: 5px;
+    text-align: center;
+    cursor:pointer;
+    transition:transform 1s, background-color 1s;
+    
+
+ }
+
+ .myworks  .card:hover{
+   background-color: #472817 ;
+   transform: scale(1.1);
+
+ }
+
+ .myworks .card h3{
+    margin: 20px 0;
+ }
+
+ .myworks .card i{
+    font-size: 25px;
+ }
+
+ /* Contact  Me */
+ /* .contactme{
+   margin-top:50px ;
+ } */
+ .contactme .container div{
+   flex-basis: 50%;
+ }
+
+ .contactme ul{
+   list-style-type: none;
+   line-height: 40px;
+   font-weight: bold;
+    
+ }
+
+ .contactme .form .form-group{
+   display: flex;
+   justify-content:space-between ;
+   margin-bottom:10px ;
+ }
+
+ .contactme .form input,
+ .contactme .form textarea,
+ .contactme .form button{
+   border-radius: 5px;
+   border: none;
+   padding:5px 10px ;
+   color: black;
+ }
+
+ .contactme .form .form-group input{
+   flex-basis: 49%;
+   height: 50px;
+    
+   
+ }
+
+ .contactme .form textarea{
+   width:100% ;
+   height: 100px;
+   margin-bottom: 5px;
+    
+ }
+
+ .contactme .form button{
+   padding: 7px 30px;
+   float: right;
+   background-color:#4E342E ;
+   color: white;
+   
+   
+}
+
+/* footer*/
+.footer{
+   background-color: #4E342E;
+    padding: 30px 0 70px 0;
+
+    
+}
+
+.footer .container{
+   justify-content: space-between;
+  
+}
+
+.footer .container .column{
+   flex-basis: 32%;
+   line-height: 35px;
+   text-align: center;
+}
+
+.footer .column h3{
+   margin-bottom: 20px;
+}
+
+.footer .container .column ul{
+   list-style-type: none;
+
+}
+
+.footer .container .column ul li a{
+   color: white;
+   text-decoration: none;
+}
+
+#gototop{
+   background-color:#4E342E ;
+   display: block;
+   width: 45px;
+   height: 50px;
+   line-height: 50px;
+   text-align: center;
+   font-size:25px ;
+   position: fixed;
+   bottom: 10px;
+   right: 10px;
+   border-radius:8px ;
+}
+
+@media(max-width:600px){
+   .main-container{
+      background-color: #484240;
+   }
+   #header .container{
+      flex-direction: column-reverse;
+      border: none;
+      border-radius: 0;
+      box-shadow:0px opx;
+   }
+   #header .content{
+      padding: 20px 0;
+   }
+    #aboutme .container{
+      flex-direction: column;
+      text-align: center;
+   }
+
+   #aboutme .content{
+      padding: 20px 0;
+   }
+    #myskill .container{
+      flex-direction: column-reverse;
+   }
+   #myskill .content{
+      text-align:center ;
+      padding: 20px 0;
+   }
+    #myworks .container{
+      flex-direction: column;
+
+   }
+    #myworks .card{
+      
+      width: 90%;
+      margin:10px  auto;
+    }
+    #contactme .container{
+      flex-direction: column;
+   }
+   #contactme .form .form-group{
+      flex-direction: column;
+   }
+   
+   
+   #contactme .form .form-group input:first-child{
+      margin-bottom: 10px;
+   }
+    .footer .container{
+      flex-direction: column;
+   }.footer .column{
+      margin:20px 0;
+   }
+   .footer .column h3{
+      margin-bottom: 10px;
+   }
+
+
+}
+
+
+
+
+
+
+
+
+
+
